@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-clean {
+  font-family: var(--font-sans);
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes butterflyFlutter {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  50% {
+    transform: scaleX(0.45) rotate(3deg);
+  }
+}
+
+@keyframes twinkleStar {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 3.2s ease-in-out infinite;
+}
+
+.animate-butterfly-wing {
+  animation: butterflyFlutter 0.24s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-twinkle {
+  animation: twinkleStar 1.8s ease-in-out infinite;
+}
+
+/* Subtle custom scrollbar for the letter on small viewports */
+.letter-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.letter-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.letter-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 195, 210, 0.24);
+  border-radius: 9999px;
+}
+
+.letter-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 195, 210, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-gentle,
+  .animate-butterfly-wing,
+  .animate-twinkle {
+    animation: none;
+  }
+}

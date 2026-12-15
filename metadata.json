@@ -1,0 +1,6 @@
+{
+  "name": "Two Souls — For Amma",
+  "description": "An interactive cosmic experience and heartfelt letter dedicated to Amma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
